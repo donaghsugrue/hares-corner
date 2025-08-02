@@ -1,0 +1,1319 @@
+@charset "UTF-8";
+
+@media all {
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Grand";
+        font-style: normal;
+        font-weight: 300;
+        src:
+            url("assets/fonts/agrandir/Agrandir-GrandLight.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-GrandLight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-GrandLight.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-GrandLight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Wide";
+        font-style: italic;
+        font-weight: 900;
+        src:
+            url("assets/fonts/agrandir/Agrandir-WideBlackItalic.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-WideBlackItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-WideBlackItalic.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-WideBlackItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Wide";
+        font-style: normal;
+        font-weight: 300;
+        src:
+            url("assets/fonts/agrandir/Agrandir-WideLight.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-WideLight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-WideLight.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-WideLight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Tight";
+        font-style: normal;
+        font-weight: normal;
+        src:
+            url("assets/fonts/agrandir/Agrandir-Tight.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-Tight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-Tight.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-Tight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir";
+        font-style: italic;
+        font-weight: 100;
+        src:
+            url("assets/fonts/agrandir/Agrandir-ThinItalic.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-ThinItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-ThinItalic.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-ThinItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Grand";
+        font-style: normal;
+        font-weight: 800;
+        src:
+            url("assets/fonts/agrandir/Agrandir-GrandHeavy.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-GrandHeavy.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-GrandHeavy.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-GrandHeavy.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/agrandir/Agrandir-TextBold.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-TextBold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-TextBold.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-TextBold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir";
+        font-style: normal;
+        font-weight: normal;
+        src:
+            url("assets/fonts/agrandir/Agrandir-Regular.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-Regular.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-Regular.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-Regular.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Agrandir Narrow";
+        font-style: normal;
+        font-weight: normal;
+        src:
+            url("assets/fonts/agrandir/Agrandir-Narrow.eot");
+        src:
+            url("assets/fonts/agrandir/Agrandir-Narrow.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/agrandir/Agrandir-Narrow.woff2") format("woff2"),
+            url("assets/fonts/agrandir/Agrandir-Narrow.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: 300;
+        src:
+            url("assets/fonts/nourd/Nourd-Light.eot");
+        src:
+            local("Nourd W05 Light"),
+            local("Nourd-Light"),
+            url("assets/fonts/nourd/Nourd-Light.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-Light.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-Light.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: 500;
+        src:
+            url("assets/fonts/nourd/Nourd-Medium.eot");
+        src:
+            local("Nourd W05 Medium"),
+            local("Nourd-Medium"),
+            url("assets/fonts/nourd/Nourd-Medium.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-Medium.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-Medium.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: normal;
+        src:
+            url("assets/fonts/nourd/Nourd-Regular.eot");
+        src:
+            local("Nourd W05 Regular"), local("Nourd-Regular"),
+            url("assets/fonts/nourd/Nourd-Regular.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-Regular.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-Regular.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: 600;
+        src:
+            url("assets/fonts/nourd/Nourd-SemiBold.eot");
+        src:
+            local("Nourd W05 SemiBold"),
+            local("Nourd-SemiBold"),
+            url("assets/fonts/nourd/Nourd-SemiBold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-SemiBold.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-SemiBold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/nourd/Nourd-Bold.eot");
+        src:
+            local("assets/fonts/nourd/Nourd W05 Bold"),
+            local("Nourd-Bold"),
+            url("assets/fonts/nourd/Nourd-Bold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-Bold.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-Bold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Nourd";
+        font-style: normal;
+        font-weight: 900;
+        src:
+            url("assets/fonts/nourd/Nourd-Heavy.eot");
+        src:
+            local("Nourd W05 Heavy"),
+            local("Nourd-Heavy"),
+            url("assets/fonts/nourd/Nourd-Heavy.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/nourd/Nourd-Heavy.woff2") format("woff2"),
+            url("assets/fonts/nourd/Nourd-Heavy.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/Migra-Extrabold.eot");
+        src:
+            local("Migra Extrabold"),
+            local("Migra-Extrabold"),
+            url("assets/fonts/migra/Migra-Extrabold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extrabold.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extrabold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/Migra-Extrabold.eot");
+        src:
+            local("Migra Extrabold"),
+            local("Migra-Extrabold"),
+            url("assets/fonts/migra/Migra-Extrabold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extrabold.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extrabold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.eot");
+        src:
+            local("Migra Italic Extrabold Italic"),
+            local("MigraItalic-ExtraboldItalic"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.woff2") format("woff2"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/Migra-Extralight.eot");
+        src:
+            local("Migra Extralight"),
+            local("Migra-Extralight"),
+            url("assets/fonts/migra/Migra-Extralight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extralight.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extralight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/Migra-Extrabold.eot");
+        src:
+            local("Migra Extrabold"),
+            local("Migra-Extrabold"),
+            url("assets/fonts/migra/Migra-Extrabold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extrabold.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extrabold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/Migra-Extrabold.eot");
+        src:
+            local("Migra Extrabold"),
+            local("Migra-Extrabold"),
+            url("assets/fonts/migra/Migra-Extrabold.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extrabold.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extrabold.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: bold;
+        src:
+            url("MigraItalic-ExtraboldItalic.eot");
+        src:
+            local("Migra Italic Extrabold Italic"),
+            local("MigraItalic-ExtraboldItalic"),
+            url("MigraItalic-ExtraboldItalic.eot?#iefix") format("embedded-opentype"),
+            url("MigraItalic-ExtraboldItalic.woff2") format("woff2"),
+            url("MigraItalic-ExtraboldItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/Migra-Extralight.eot");
+        src:
+            local("Migra Extralight"),
+            local("Migra-Extralight"),
+            url("assets/fonts/migra/Migra-Extralight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extralight.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extralight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: 200;
+        src:
+            url("MigraItalic-ExtralightItalic.eot");
+        src:
+            local("Migra Italic Extralight Italic"),
+            local("MigraItalic-ExtralightItalic"),
+            url("MigraItalic-ExtralightItalic.eot?#iefix") format("embedded-opentype"),
+            url("MigraItalic-ExtralightItalic.woff2") format("woff2"),
+            url("MigraItalic-ExtralightItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: 200;
+        src:
+            url("MigraItalic-ExtralightItalic.eot");
+        src:
+            local("Migra Italic Extralight Italic"),
+            local("MigraItalic-ExtralightItalic"),
+            url("MigraItalic-ExtralightItalic.eot?#iefix") format("embedded-opentype"),
+            url("MigraItalic-ExtralightItalic.woff2") format("woff2"),
+            url("MigraItalic-ExtralightItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/Migra-Extralight.eot");
+        src:
+            local("Migra Extralight"),
+            local("Migra-Extralight"),
+            url("assets/fonts/migra/Migra-Extralight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extralight.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extralight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: bold;
+        src:
+            url("MigraItalic-ExtraboldItalic.eot");
+        src:
+            local("Migra Italic Extrabold Italic"),
+            local("MigraItalic-ExtraboldItalic"),
+            url("MigraItalic-ExtraboldItalic.eot?#iefix") format("embedded-opentype"),
+            url("MigraItalic-ExtraboldItalic.woff2") format("woff2"),
+            url("MigraItalic-ExtraboldItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: normal;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/Migra-Extralight.eot");
+        src:
+            local("Migra Extralight"),
+            local("Migra-Extralight"),
+            url("assets/fonts/migra/Migra-Extralight.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/Migra-Extralight.woff2") format("woff2"),
+            url("assets/fonts/migra/Migra-Extralight.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: bold;
+        src:
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.eot");
+        src:
+            local("Migra Italic Extrabold Italic"),
+            local("MigraItalic-ExtraboldItalic"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.woff2") format("woff2"),
+            url("assets/fonts/migra/MigraItalic-ExtraboldItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.eot");
+        src:
+            local("Migra Italic Extralight Italic"),
+            local("MigraItalic-ExtralightItalic"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.woff2") format("woff2"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.woff") format("woff");
+    }
+
+    @font-face {
+        font-display: swap;
+        font-family: "Migra";
+        font-style: italic;
+        font-weight: 200;
+        src:
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.eot");
+        src:
+            local("Migra Italic Extralight Italic"),
+            local("MigraItalic-ExtralightItalic"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.eot?#iefix") format("embedded-opentype"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.woff2") format("woff2"),
+            url("assets/fonts/migra/MigraItalic-ExtralightItalic.woff") format("woff");
+    }
+
+}
+
+:root {
+    font-size: clamp(22px, 18px, 16px);
+
+    --font-body: "Nourd", "Trebuchet MS", trebuchet, system-ui, sans-serif;
+    --font-title: "Migra", var(--font-body);
+    --font-tertiary: "Agrandir Grand", var(--font-title);
+
+    /* color-scheme: light dark; */
+
+    --white: #FFFFFF;
+    --off-white: #F6F0EE;
+    --black: #000000;
+    --off-black: #1F2B21;
+    --pink: #FFBBDC;
+    --dark-pink: #E8A8D4;
+    --green: #458925;
+    --dark-green: #436C23;
+    --navy: #273D50;
+    --grey: #414141;
+
+    --site-width: 1600px;
+    --spacing-1x: 10px;
+    --spacing-2x: calc(var(--spacing-1x) * 2);
+    --spacing-3x: calc(var(--spacing-1x) * 3);
+    --spacing-4x: calc(var(--spacing-1x) * 4);
+    --spacing-5x: calc(var(--spacing-1x) * 5);
+    --spacing-6x: calc(var(--spacing-1x) * 6);
+    --spacing-7x: calc(var(--spacing-1x) * 2);
+    --spacing-8x: calc(var(--spacing-1x) * 8);
+    --spacing-9x:  calc(var(--spacing-1x) * 9);
+    --spacing-10x: calc(var(--spacing-1x) * 10);
+    --spacing-20x: calc(var(--spacing-1x) * 20);
+    --spacing-200x: calc(var(--spacing-1x) * 200);
+
+    --bezier: cubic-bezier(0.26, 0.73, 0.6, 0.96);
+    --transition: all 0.6s var(--bezier, cubic-bezier(0.26, 0.73, 0.6, 0.96));
+}
+
+@media all { /* Reset */
+
+    /* --- Every element --- */
+    * {
+        vertical-align: baseline;
+        box-sizing: border-box;
+
+        color: inherit;
+
+        font: inherit;
+        font-family: var(--font-body, "Nourd", "Trebuchet MS", trebuchet, system-ui, sans-serif);
+        font-size: 100%;
+
+        padding: 0;
+        border: 0;
+        margin: 0;
+    }
+
+    /* --- Scrollbar customisation --- */
+    ::-webkit-scrollbar {
+        width: var(--spacing-x2, 10px);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--dark-pink, #E8A8D4);
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--off-white, #F6F0EE);
+    }
+
+    /* --- Highlight selection --- */
+    ::selection {
+        background: var(--off-white, #F6F0EE);
+        color: var(--dark-green, #436C23);
+    }
+
+    .white *::selection {
+        background: var(--dark-green, #436C23);
+        color: var(--off-white, #F6F0EE);
+    }
+
+    /* --- Tab navigation highlighting --- */
+    *:focus {
+        outline: 1px solid var(--green, #458925);
+    }
+
+    .green *:focus {
+        outline: 1px solid var(--pink, #FFBBDC);
+    }
+    
+    /* --- Basic browser elements --- */
+    *:not(footer) a {
+        text-decoration: none;
+
+        transition: var(--transition, all 0.6s var(--bezier, cubic-bezier(0.26, 0.73, 0.6, 0.96)));
+    }
+
+    /* *:not(footer) a:visited:not(.button) {
+        color: var(--green, #458925);
+    } */
+
+    audio, canvas, embed, iframe, img, video {
+        display: block;
+        font-style: italic;
+    }
+
+    article, aside, details, menu, nav {
+        display: block;
+    }
+
+    ol, ul {
+        list-style: none;
+    }
+
+    blockquote, q {
+        quotes: none;
+    }
+
+    table {
+        border-collapse: collapse;
+        border-spacing: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        align-self: stretch;
+
+        font-family: var(--font-title, "Migra");
+        font-weight: 600;
+        text-align: start;
+        
+        max-width: 75%;
+    }
+
+    h1 {
+        align-self: unset;
+        color: var(--pink, #FFBBDC);
+
+        font-size: 7rem;
+        text-align: center;
+
+        max-width: 100%;
+    }
+
+    h2 {
+        color: var(--pink, #FFBBDC);
+    
+        font-size: 3.5rem;
+    }
+
+    h3 {
+        color: var(--pink, #FFBBDC);
+    
+        font-size: 2.25rem;
+    }
+
+    h4 {
+        color: var(--pink, #FFBBDC);
+    
+        font-size: 2rem;
+    }
+
+    h5 {
+        color: var(--dark-green, #436C23);
+
+        font-size: 1.25rem;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    h6 { /* Not in use I don't think */
+        color: var(--dark-green, #436C23);
+
+        font-size: 1rem;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        scroll-behavior: smooth;
+        scroll-snap-type: mandatory;
+        scroll-snap-points-y: repeat(100%);
+        
+        background-color: var(--off-white, #F6F0EE);
+
+        padding: 0;
+        margin: 0;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+}
+
+@media all { /* Header */
+
+    header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        /* position: fixed; */
+
+        background-color: transparent;
+        color: var(--off-black, #1F2B21);
+
+        min-height: var(--spacing-5x, 50px);
+        min-width: 100vw;
+        top: 0px;
+        padding-block: var(--spacing-2x, 20px);
+        padding-inline: var(--spacing-4x, 40px);
+        z-index: 4;
+    }
+
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        width: min(100%, var(--spacing-200x));
+        column-gap: var(--spacing-2x, 20px);
+    }
+
+    header p {
+        color: var(--white, #FFFFFF);
+
+        font-family: var(--font-tertiary);
+        font-size: 1.3rem;
+        text-shadow: 0px 0px 50px var(--black, #000000);
+        text-transform: uppercase;
+    }
+
+    figure {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    figcaption {
+        visibility: hidden;
+
+        font-style: italic;
+    }
+
+}
+
+@media all { /* Colourways */
+    
+    .pink:not(footer) {
+        background-color: var(--pink, #FFBBDC);
+        color: var(--grey, #545454);
+    }
+
+    .pink:not(footer) :where(h1, h2, h3, h4, h5, h6) {
+        color: var(--green, #458925);     
+    }
+
+    .green:not(footer) {
+        background-color: var(--dark-green, #436C23);
+        color: var(--white, #FFFFFF);
+    }
+
+    .white {
+        background-color: var(--off-white, #F6F0EE);
+        color: var(--green, #458925);
+    }
+
+}
+
+@media all { /* Blocks */
+
+    section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+
+        scroll-snap-align: start;
+
+        min-height: 100vh;
+        width: 100vw;
+        column-gap: var(--spacing-2x, 20px);
+        row-gap: var(--spacing-4x, 40px);
+        padding-block: var(--spacing-10x, 100px);
+        padding-inline: var(--spacing-8x, 80px);
+    }
+
+    /* Hero */
+    .hero {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+
+        background-color: transparent;
+
+        min-height: 100vh;
+    }
+
+    .hero h1 {
+        text-shadow: 0px 0px 50px var(--black, #000000);
+
+        z-index: 1;
+    }
+    
+    .hero img {
+        position: absolute;
+        object-fit: cover;
+        
+        width: 100%;
+        height: 100%;
+        top: 0px;
+    }
+
+    /* Menu block */
+    .menu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    article {
+        align-self: stretch;
+    }
+
+    /* Masonry block*/
+    .masonry {}
+
+
+
+
+
+    /* Columns Block*/
+    .columns {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items:center;
+    }
+
+    .columns :where(h1, h2, h3, h4, h5, h6) {
+        grid-column: 1 / -1;
+    }
+
+    .columns > div {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-self: stretch;
+
+        column-gap: var(--spacing-2x, 40px);
+        row-gap: var(--spacing-4x, 20px);
+    }
+
+    .column {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        row-gap: var(--spacing-4x, 40px);
+    }
+
+    .column h5 {
+        font-family: var(--font-body, "Nourd");
+    }
+
+    /* Table block */
+    .table {
+        display: grid;
+        grid-template-rows: repeat(2, auto) repeat(2, 1fr);
+
+        background-color: var(--white, #FFFFFF);
+
+        column-gap: var(--spacing-6x, 60px);
+        row-gap: var(--spacing-4x, 40px);
+    }
+
+    .table h2,
+    .table .subheading {
+        grid-column: 1 / -1;
+    }
+
+    .table h2 {
+        color: var(--dark-green, #436C23);
+    }
+
+    .subheading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        color: var(--pink, #FFBBDC);
+
+        text-align: center;
+
+        column-gap: var(--spacing-5x, 50px);
+    }
+
+    .subheading::before,
+    .subheading::after {
+        content: "";
+        display: block;
+
+        background-color: var(--pink, #FFBBDC);
+
+        height: 1px;
+        width: min(50%, 600px);
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-self: stretch;
+        position: relative;
+
+        background-color: var(--off-white, #F6F0EE);
+        color: var(--grey, #545454);
+
+        font-weight: 600;
+
+        row-gap: var(--spacing-2x, 20px);
+        padding-inline: var(--spacing-6x, 60px);
+        padding-block: var(--spacing-4x, 40px);
+    }
+
+    .card h3 {
+        position: absolute;
+
+        color: var(--dark-green, #436C23);
+
+        font-family: var(--font-body, "Nourd");
+        font-size: 1.75rem;
+        font-weight: 800;
+        text-transform: uppercase;
+
+        left: calc(1.75rem / 2.25);
+        bottom: 0px;
+        transform: rotate(-90deg);
+        transform-origin: 0% 100%;
+    }
+
+    .card i {
+        color: var(--pink, #FFBBDC);
+        font-size: 2rem;
+    }
+
+}
+
+@media all { /* Class based elements */
+
+    .sr-only {
+        position: absolute;
+        visibility: hidden;
+
+        opacity: 0;
+
+        font-style: italic;
+
+        bottom: -100%;
+        right: -100%;
+    }
+
+    .button {
+        background-color: var(--pink, #E8A8D4);
+        color: var(--off-black, #1F2B21);
+
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-align: center;
+        text-transform: uppercase;
+
+        width: min(100%, 500px);
+        padding-block: var(--spacing-1x, 10px);
+        padding-inline: var(--spacing-3x, 30px);
+
+        transition: var(--transition, all 0.6s var(--bezier, cubic-bezier(0.26, 0.73, 0.6, 0.96)));
+    }
+
+    .button:hover,
+    .button:focus {
+        background-color: var(--dark-pink, #E8A8D4);
+    }
+
+    .pink .button {
+        background-color: var(--green, #458925);
+    }
+
+    .pink .button:hover,
+    .pink .button:focus {
+        background-color: var(--dark-green, #436C23);
+    }
+
+}
+
+@media all { /* Footer */
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        background-color: var(--dark-pink, #E8A8D4);
+        color: var(--grey, #545454);
+
+        min-height: 100vh;
+        width: 100vw;
+        padding-block: var(--spacing-10x, 100px);
+        padding-inline: var(--spacing-8x, 80px);
+    }
+
+    footer h4 {
+        color: var(--grey, #545454);
+
+        font-family: var(--font-tertiary);
+        font-size: 2rem;
+        font-weight: 800;
+        text-transform: uppercase;
+
+        max-width: 100%;
+    }
+
+    footer .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        width: 100%;
+        column-gap: var(--spacing-2x, 20px);
+        row-gap: var(--spacing-6x, 60px);
+    }
+
+    footer a:hover {
+        color: var(--dark-green, #436C23);
+    }
+
+    footer h5 {
+        color: var(--grey, #545454);
+        
+        font-family: var(--font-body, "Nourd");
+        font-size: 1rem;
+        font-weight: 800;
+        text-transform: uppercase;
+
+        margin-bottom: var(--spacing-2x, 20px);
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        row-gap: var(--spacing-1x, 10px);
+    }
+
+    footer .container > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        row-gap: var(--spacing-1x, 10px);
+    }
+
+    address {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        font-style: normal;
+
+        row-gap: var(--spacing-1x, 10px);
+    }
+
+    small {
+        font-size: 0.5rem;
+        text-align: center;
+    }
+
+}
+
+@media only screen and (min-width: 1599px) {
+    header .container,
+    section,
+    footer {
+        padding-inline: max(calc((100% - var(--site-width)) / 2), var(--spacing-8x, 80px));
+    }
+}
+
+@media only screen and (max-width: 1199px) {
+
+    h1, h2, h3, h4, h5, h6 {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 6rem;
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding-block: var(--spacing-8x, 80px);
+        padding-inline: var(--spacing-6x, 60px);
+    }
+
+    .columns > div {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .column {
+        max-width: 45%;
+        row-gap: var(--spacing-2x, 20px);
+    }
+
+    footer {
+        padding-block: var(--spacing-8x, 80px);
+        padding-inline: var(--spacing-6x, 60px);
+    }
+
+    footer .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer h5 {
+        margin-bottom: var(--spacing-1x, 10px);
+    }
+
+    address {
+        grid-column: 1 / span 2;
+    }
+
+}
+
+@media only screen and (max-width: 749px) {
+
+    h1 {
+        font-size: 5.5rem;
+    }
+
+    .columns > div {
+        flex-direction: column;
+
+        row-gap: var(--spacing-6x, 60px);
+    }
+
+    .column {
+        max-width: 100%;
+    }
+
+    .table {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media only screen and (max-width: 599px) {
+
+    :root {
+        font-size: clamp(18px, 16px, 16px);
+    }
+
+    header {
+        position: absolute;
+    }
+
+    h1 {
+        font-size: 5rem;
+    }
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    h3 {
+        font-size: 1.75rem;
+    }
+
+    h4 {
+        font-size: 1.5rem;
+    }
+
+    h5 {
+        font-size: 1rem;
+    }
+
+    h6 { /* Not in use I don't think */
+        font-size: 0.75rem;
+    }
+
+    section,
+    footer {
+        padding-block: var(--spacing-6x, 60px);
+        padding-inline: var(--spacing-4x, 40px);
+    }
+
+    footer h4 {
+        text-align: center;
+    }
+
+    footer .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer h5 {
+        margin-bottom: 0px;
+    }
+
+}
+
+@media only screen and (max-width: 299px) {
+    
+    :root {
+        font-size: clamp(16px, 14px, 14px);
+    }
+
+    section,
+    footer {
+        padding-block: var(--spacing-4x, 40px);
+        padding-inline: var(--spacing-2x, 20px);
+    }
+
+    .card h3 {
+        left: 1.75rem;
+    }
+
+}
+
+@media (prefers-color-scheme: dark) {
+
+    ::-webkit-scrollbar-track {
+        background: var(--off-black, #1F2B21);
+    }
+
+    ::selection {
+        background: var(--off-white, #F6F0EE);
+        color: var(--dark-green, #436C23);
+    }
+
+    .white *::selection {
+        background: var(--off-white, #F6F0EE);
+        color: var(--dark-green, #436C23);
+    }
+
+    .pink *::selection {
+        background: var(--dark-green, #436C23);
+        color: var(--off-white, #F6F0EE);
+    }
+
+    *:focus {
+        outline: 1px solid var(--pink, #FFBBDC);
+    }
+
+    .green *:focus {
+        outline: 1px solid var(--pink, #FFBBDC);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        color: var(--pink, #FFBBDC);
+    }
+
+    h5,
+    h6 {
+        color: var(--off-white, #F6F0EE);
+    }
+
+    body {
+        background-color: var(--off-black, #1F2B21);
+    }
+
+    header {
+        color: var(--off-white, #F6F0EE);
+    }
+
+    .pink:not(footer) {
+        background-color: var(--pink, #FFBBDC);
+        color: var(--grey, #545454);
+    }
+
+    .pink:not(footer) :where(h1, h2, h3, h4, h5, h6) {
+        color: var(--green, #458925);     
+    }
+
+    .green:not(footer) {
+        background-color: var(--green, #458925);
+        color: var(--white, #FFFFFF);
+    }
+
+    .white {
+        background-color: var(--off-black, #1F2B21);
+        color: var(--off-white, #F6F0EE);
+    }
+
+    .table {
+        background-color: var(--black, #000000);
+    }
+
+    .table h2 {
+        color: var(--dark-pink, #E8A8D4);
+    }
+
+    .card {
+        background-color: var(--off-black, #1F2B21);
+        color: var(--off-white, #F6F0EE);
+    }
+
+    .card h3 {
+        color: var(--pink, #FFBBDC);
+    }
+
+    .button {
+        background-color: var(--pink, #E8A8D4);
+        color: var(--off-black, #1F2B21);
+    }
+
+    .button:hover,
+    .button:focus {
+        background-color: var(--dark-pink, #E8A8D4);
+    }
+
+    .pink .button {
+        background-color: var(--green, #458925);
+    }
+
+    .pink .button:hover,
+    .pink .button:focus {
+        background-color: var(--dark-green, #436C23);
+    }
+    
+    footer {
+        background-color: var(--black, #000000);
+        color: var(--off-white, #F6F0EE);
+    }
+
+    footer h4 {
+        color: var(--off-white, #F6F0EE);
+    }
+
+    footer a:hover {
+        color: var(--dark-pink, #E8A8D4);
+    }
+
+    footer h5 {
+        color: var(--off-white, #F6F0EE);
+    }
+
+}
